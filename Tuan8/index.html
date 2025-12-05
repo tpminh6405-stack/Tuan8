@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang cá nhân - Đỗ Nhật Minh</title>
+
+    <meta name="keywords" content="Khoa CNTTKD, HTML, UEH, Đỗ Nhật Minh, 31231021005" />
+    <meta property="og:title" content="Bài tập HTML - Đỗ Nhật Minh" />
+    <meta property="og:description" content="Bài tập HTML - Môn Phát triển ứng dụng thương mại điện tử" />
+    <meta property="og:image" content="https://github.com/31231024833/quanghuynh/blob/main/retouch_2024092915583726.jpg?raw=true" />
+
+    <style>
+        /* --- Style gốc từ file mới --- */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8fafc; /* Nền từ file mới */
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: white;
+            text-align: center;
+            padding: 20px 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header img {
+            max-width: 420px; /* Chỉnh lại cho vừa vặn */
+            height: auto;
+        }
+
+        main {
+            padding: 30px 20px; /* Vùng đệm cho nội dung chính */
+        }
+        
+        footer {
+            margin-top: 50px;
+            background-color: #e3f2fd;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.95rem;
+            border-top: 2px solid #004b8d;
+        }
+
+        footer strong {
+            color: #004b8d;
+        }
+
+        /* --- Style gốc từ file index.html (profile) --- */
+        .container {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto; /* Xóa margin-top để dính vào header */
+            padding: 30px;
+            line-height: 1.6;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 20px;
+            border: 4px solid #eee;
+        }
+
+        .container h1, .container h2 {
+            text-align: center;
+            color: #005a9c;
+        }
+        
+        .container h2 {
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+
+        .social-links {
+            text-align: center;
+            list-style: none;
+            padding: 0;
+        }
+
+        .social-links li {
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        .social-links a {
+            text-decoration: none;
+            color: #005a9c;
+            font-weight: bold;
+        }
+
+        .exercise-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .exercise-list li {
+            margin-bottom: 10px;
+        }
+
+        .exercise-list a {
+            display: block;
+            padding: 12px 15px;
+            background-color: #f4f4f4;
+            color: #005a9c;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s, padding-left 0.3s;
+        }
+
+        .exercise-list a:hover {
+            background-color: #e9ecef;
+            padding-left: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img
+            src="data:image/png;base64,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"
+            alt="Logo Khoa Công nghệ Thông tin Kinh doanh"
+        />
+    </header>
+
+    <main>
+        <div class="container">
+            
+            <img 
+                src="https://scontent.fsgn2-10.fna.fbcdn.net/v/t39.30808-1/463176355_1218392902543323_2512601144215361274_n.jpg?stp=cp6_dst-jpg_s200x200_tt6&_nc_cat=109&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeF_l20p9J_e1XtwD-ouuKkA607sxL8wGLTrTuzEvzAYtHh9590FDMWF1xQoyskDell97mXpLAcVT8My5FpCnFxl&_nc_ohc=YUQK2AEhhdAQ7kNvwFLxzuK&_nc_oc=AdkUBY25C5AbR1jRKN-yrB1YLaGh7hju7l6wmzC8SnvWCGXm4IAqtI2LWWWoQWJi1uY&_nc_zt=24&_nc_ht=scontent.fsgn2-10.fna&_nc_gid=h0KGaYBbmeXhWgeAQqzNFQ&oh=00_AflTFyc4704G-fqKEmlHWGKTdYd6PSZKuNwNvGLn3sHzgQ&oe=69382ECC" 
+                alt="Ảnh đại diện" 
+                class="profile-pic">
+            
+            <h1>Đỗ Nhật Minh</h1>
+            <p style="text-align: center; font-size: 1.1em; color: #555;">MSSV: 31231024833</p>
+            
+            <h2>Thông tin liên hệ</h2>
+            <ul class="social-links">
+                <li><a href="httpsG://github.com/quanghuynh" target="_blank">GitHub</a></li>
+                <li><a href="https://www.facebook.com/nhat.minh.786060" target="_blank">Facebook</a></li>
+                <li><a href="mailto:minhdo.31231021005@st.ueh.edu.vn" target="_blank">Email</a></li>
+            </ul>
+            
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
+            
+            <h2>Bài tập HTML (Môn TMĐT)</h2>
+            
+            <ul class="exercise-list">
+                <li><a href="Vidu1.js" target="_blank">Bài tập Tuần 8 - Ví dụ 1</a></li>
+               
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p><strong>Giảng viên hướng dẫn:</strong> TS. Nguyễn Mạnh Tuấn</p>
+        <p><strong>Sinh viên thực hiện:</strong> Đỗ Nhật Minh - <strong>MSSV:</strong> 31231021005</p>
+        <p><strong>Lớp:</strong> EEP002 - <strong>Khóa:</strong> K49</p>
+        <p><strong>Khoa:</strong> Công nghệ thông tin kinh doanh</p>
+    </footer>
+
+</body>
+</html>
